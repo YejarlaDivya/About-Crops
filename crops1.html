@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Crop Recommendation System</title>
+
+<style>
+body { font-family: Arial; margin: 0; }
+header, footer { background: #4CAF50; color: white; padding: 10px; }
+nav a { color: white; margin: 0 10px; text-decoration: none; }
+.banner { background: #c8e6c9; padding: 30px; text-align: center; }
+.main { display: flex; padding: 15px; }
+.box { width: 50%; padding: 10px; }
+input, button { width: 100%; margin: 5px 0; padding: 5px; }
+table { width: 100%; border-collapse: collapse; }
+table, th, td { border: 1px solid black; padding: 5px; }
+</style>
+
+</head>
+<body>
+
+<header>
+  🌱 Crop Recommendation System
+  <nav style="float:right;">
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Login</a>
+  </nav>
+</header>
+
+<div class="banner">
+  <a href="#">Click Here for Crop Details</a>
+</div>
+
+<div class="main">
+
+  <div class="box">
+    <h3>Soil Details</h3>
+    <img src="https://via.placeholder.com/200"><br><br>
+
+    <h3>Farmer Form</h3>
+    <input type="text" placeholder="Farmer Name">
+    <input type="text" placeholder="Soil Type">
+    <input type="number" placeholder="Rainfall">
+    <input type="date">
+    <button>Recommend Crop</button>
+  </div>
+
+  <div class="box">
+    <h3>About System</h3>
+    <p>This system recommends crops based on soil and weather.</p>
+
+    <h3>Recommended Crops</h3>
+    <table>
+      <tr><th>Crop</th><th>Season</th></tr>
+      <tr><td>Rice</td><td>Kharif</td></tr>
+      <tr><td>Wheat</td><td>Rabi</td></tr>
+    </table>
+  </div>
+
+</div>
+
+<footer>
+  Address | Phone | Email
+</footer>
+
+</body>
+</html>
